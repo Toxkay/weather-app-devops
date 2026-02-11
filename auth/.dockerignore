@@ -1,0 +1,35 @@
+# Git files
+.git
+.gitignore
+.gitattributes
+
+# Docker files (don't copy into build context)
+Dockerfile
+.dockerignore
+docker-compose*
+
+# Environment and secrets
+*.env
+.env.*
+secrets.dev.yaml
+
+# IDE and editor files
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Build outputs
+bin/
+obj/
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log
+
+# OS files
+.DS_Store
+Thumbs.db
